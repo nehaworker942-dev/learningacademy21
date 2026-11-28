@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>99CRICEXC | Join Us Today</title>
+<meta name="description" content="99CRICEXC community mein judiye. Live match updates, expert analysis, match discussions aur upcoming fixtures, sab WhatsApp par.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#190A3F;
+  --bg-2:#2B1170;
+  --gold:#FFC83D;
+  --orange:#FF7A1A;
+  --green:#25D366;
+  --green-dark:#0F8F44;
+  --text:#F4EFFF;
+  --muted:#BFB1E6;
+  --card:rgba(255,255,255,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{
+  font-family:'Nunito Sans',system-ui,sans-serif;
+  color:var(--text);
+  background:
+    linear-gradient(115deg,transparent 62%,rgba(255,200,61,.16) 62.2%,rgba(255,200,61,.16) 63%,transparent 63.2%),
+    linear-gradient(115deg,transparent 66%,rgba(124,58,237,.35) 66.2%,rgba(124,58,237,.35) 74%,transparent 74.2%),
+    radial-gradient(circle at 50% 0%,var(--bg-2) 0,var(--bg) 70%);
+}
+.page{
+  height:100dvh;max-width:460px;margin:0 auto;
+  padding:calc(14px + env(safe-area-inset-top,0px)) 20px calc(14px + env(safe-area-inset-bottom,0px));
+  display:flex;flex-direction:column;justify-content:space-between;gap:clamp(8px,1.6vh,16px);
+  text-align:center;
+}
+.brand{
+  font-family:'Lilita One',sans-serif;
+  font-size:clamp(2rem,6.5vh,3rem);line-height:1;letter-spacing:.5px;
+  color:var(--orange);
+  -webkit-text-stroke:2px #0E5B4D;paint-order:stroke fill;
+  text-shadow:0 3px 0 #0E5B4D,0 0 22px rgba(255,122,26,.55);
+}
+.trust{
+  display:inline-block;margin:6px auto 0;padding:5px 14px;border-radius:999px;
+  background:var(--gold);color:#2A1A00;font-weight:800;font-size:clamp(.72rem,1.9vh,.85rem);
+}
+h1{
+  font-family:'Lilita One',sans-serif;font-weight:400;
+  font-size:clamp(1.7rem,5.4vh,2.5rem);line-height:1.08;
+}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{color:var(--muted);font-size:clamp(.85rem,2.2vh,1rem);line-height:1.45;margin-top:6px}
+
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.feat{
+  display:flex;align-items:center;gap:10px;text-align:left;
+  padding:clamp(7px,1.5vh,12px) 12px;border-radius:14px;
+  background:var(--card);border:1px solid rgba(255,200,61,.22);
+  font-weight:700;font-size:clamp(.78rem,2vh,.92rem);line-height:1.2;
+}
+.feat svg{flex:none;width:clamp(22px,3.8vh,28px);height:clamp(22px,3.8vh,28px);fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.strip{
+  display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px;
+  color:var(--muted);font-size:clamp(.74rem,1.9vh,.86rem);font-weight:600;
+}
+.strip b{color:var(--text)}
+
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  width:100%;padding:clamp(12px,2.4vh,18px) 20px;border-radius:18px;
+  background:linear-gradient(#34E27A,var(--green));color:#032B16;
+  font-family:'Lilita One',sans-serif;font-size:clamp(1.3rem,3.6vh,1.7rem);
+  text-decoration:none;
+  box-shadow:0 7px 0 var(--green-dark),0 0 28px rgba(37,211,102,.35);
+  transition:transform .12s ease,box-shadow .12s ease;
+}
+.btn svg{width:1.4em;height:1.4em;fill:currentColor}
+.btn:hover{transform:translateY(2px);box-shadow:0 5px 0 var(--green-dark),0 0 28px rgba(37,211,102,.35)}
+.btn:active{transform:translateY(7px);box-shadow:0 0 0 var(--green-dark)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.note{margin-top:10px;color:var(--muted);font-size:clamp(.72rem,1.8vh,.82rem)}
+.timer{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:clamp(8px,1.8vh,14px);text-align:left}
+.ring{position:relative;flex:none;width:clamp(42px,7.2vh,56px);height:clamp(42px,7.2vh,56px)}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:4.5;stroke-linecap:round}
+.ring .track{stroke:rgba(255,255,255,.16)}
+.ring .bar{stroke:var(--gold);stroke-dasharray:100;stroke-dashoffset:0;animation:drain 5s linear forwards}
+.ring .bar.stop{animation-play-state:paused}
+@keyframes drain{to{stroke-dashoffset:100}}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:'Lilita One',sans-serif;font-weight:400;font-size:clamp(1.2rem,3.4vh,1.6rem);color:var(--gold)}
+.timer p{color:var(--muted);font-size:clamp(.74rem,1.9vh,.86rem);line-height:1.35}
+.timer strong{display:block;color:var(--text);font-size:1.05em}
+.legal{color:var(--muted);font-size:clamp(.62rem,1.5vh,.72rem);line-height:1.4}.legal a{color:var(--gold)}.legal p+p{margin-top:3px}.tag{font-family:'Lilita One',sans-serif;color:var(--gold);font-size:clamp(.95rem,2.4vh,1.15rem);letter-spacing:.5px}
+
+@media (prefers-reduced-motion:no-preference){
+  .brand{animation:drop .7s cubic-bezier(.2,1.4,.4,1) both}
+  @keyframes drop{from{opacity:0;transform:translateY(-18px) scale(.94)}to{opacity:1;transform:none}}
+}
+.btn{position:relative;overflow:hidden}
+.btn::after{
+  content:"";position:absolute;top:0;bottom:0;left:-60%;width:35%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);
+  transform:skewX(-20deg);pointer-events:none;
+}
+@media (prefers-reduced-motion:no-preference){
+  .btn{animation:pulse 1.8s ease-in-out infinite}
+  .btn::after{animation:shine 2.8s ease-in-out infinite}
+  .btn svg{animation:ring 2.8s ease-in-out infinite;transform-origin:50% 60%}
+  @keyframes pulse{
+    0%,100%{scale:1;filter:drop-shadow(0 0 0 rgba(37,211,102,0))}
+    50%{scale:1.035;filter:drop-shadow(0 0 14px rgba(37,211,102,.75))}
+  }
+  @keyframes shine{0%,35%{left:-60%}75%,100%{left:130%}}
+  @keyframes ring{
+    0%,60%,100%{transform:rotate(0)}
+    66%{transform:rotate(-14deg)}72%{transform:rotate(12deg)}
+    78%{transform:rotate(-9deg)}84%{transform:rotate(6deg)}90%{transform:rotate(0)}
+  }
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+@media (min-width:700px){.page{padding-top:32px;padding-bottom:32px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header>
+    <div class="brand">99CRICEXC</div>
+    <span class="trust">Fast &amp; Secure Sign-up</span>
+  </header>
+
+  <div>
+    <h1>Join Us <em>Today</em></h1>
+    <p class="sub">Official Registration Portal</p>
+  </div>
+
+  <div class="feats">
+    <div class="feat">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></svg>
+      Live Match Updates
+    </div>
+    <div class="feat">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V13M10 20V9M16 20V12M22 20V4M3 20h19"/></svg>
+      Expert Analysis
+    </div>
+    <div class="feat">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg>
+      Match Discussions
+    </div>
+    <div class="feat">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      Upcoming Fixtures
+    </div>
+  </div>
+
+  <div class="strip"><span><b>Secure Access</b></span><span><b>Quick Register</b></span><span><b>24/7 Support</b></span></div>
+
+  <div>
+    <a class="btn" id="join" href="https://tinyurl.com/yre9hzyw" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+      Join Now
+    </a>
+    <div class="timer" role="timer" aria-live="polite">
+      <div class="ring">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle class="track" cx="22" cy="22" r="19"/><circle class="bar" id="bar" cx="22" cy="22" r="19" pathLength="100"/></svg>
+        <b id="sec">5</b>
+      </div>
+      <p><strong id="tmsg">WhatsApp apne aap khulega</strong><span id="tsub">Ya abhi &ldquo;Join Now&rdquo; dabaiye</span></p>
+    </div>
+  </div>
+
+  <footer class="legal"><p>Ads managed by <a href="https://telegram.me/+TRlJl628l-FkMWE9" target="_blank" rel="noopener">@Nexgroww_agency</a></p><p><b>Disclaimer:</b> Ye ek independent promotional page hai. Linked platform ka use aapki apni zimmedari par hai. Please play responsibly. 18+ only. Kisi bhi tarah ki guarantee nahi di jati.</p></footer>
+</main>
+<!-- <script>
+(function(){
+  var link="https://tinyurl.com/yre9hzyw", left=5;
+  var sec=document.getElementById("sec"), bar=document.getElementById("bar");
+  var msg=document.getElementById("tmsg"), sub=document.getElementById("tsub");
+  function opening(){ msg.textContent="WhatsApp khul raha hai..."; sub.textContent=""; }
+  var timer=setInterval(function(){
+    left--;
+    if(left>0){ sec.textContent=left; return; }
+    clearInterval(timer);
+    sec.textContent="0";
+    opening();
+    window.location.href=link;
+  },1000);
+  document.getElementById("join").addEventListener("click",function(){
+    clearInterval(timer);
+    bar.classList.add("stop");
+    opening();
+  });
+})();
+</script> -->
+</body>
+</html>
